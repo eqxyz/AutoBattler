@@ -11,7 +11,7 @@ public abstract class AbilityBase : IAbility
     //value это число из cards.json и оно должно быть > 0
     protected AbilityBase(int value)
     {
-        if (value <= 0) throw new ArgumentOutOfRangeException(nameof(value), "Ability value must be greater than 0.");
+        if (value <= 0) throw new ArgumentOutOfRangeException(nameof(value), "Значение способности должно быть больше 0");
         Value = value;
     }
     //название способности
