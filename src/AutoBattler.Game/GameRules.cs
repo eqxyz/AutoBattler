@@ -2,7 +2,7 @@ using AutoBattler.Contracts;
 
 namespace AutoBattler.Game;
 
-/// <summary>правила игры- штраф проигравшему, конец игры, победитель</summary>
+/// <summary>правила  игры- штраф проигравшему, конец игры, победитель</summary>
 public static class GameRules
 {
     /// <summary>штраф проигравшему- выжившие победителя × урон за бойца</summary>
