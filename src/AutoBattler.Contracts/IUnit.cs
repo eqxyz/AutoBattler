@@ -1,6 +1,6 @@
 namespace AutoBattler.Contracts;
 
-/// <summary>Боец в бою.</summary>
+///<summary>Боец в бою</summary>
 public interface IUnit
 {
     /// <summary>Номер бойца.</summary>

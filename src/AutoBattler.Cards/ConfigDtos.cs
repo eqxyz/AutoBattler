@@ -1,6 +1,6 @@
 namespace AutoBattler.Cards;
 
-//классы только для чтения JSON. Дальше из них делаются Card и LevelInfo.
+//классы только для чтения JSON. Дальше из них делаются Card и LevelInfo
 
 //корневой обьект json-файла с картами
 internal sealed class CardsFileDto

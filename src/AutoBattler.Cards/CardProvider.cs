@@ -7,7 +7,7 @@ namespace AutoBattler.Cards;
 ///<summary>читает карты из cards.json и проверяет их</summary>
 public sealed class CardProvider : ICardProvider
 {
-    //настройки чтения JSON (стиль camelCase в JSON)
+    //настройки чтения JSON
     private static readonly JsonSerializerOptions JsonOptions = new(JsonSerializerDefaults.Web);
 
     //список всех карт (для перебора)

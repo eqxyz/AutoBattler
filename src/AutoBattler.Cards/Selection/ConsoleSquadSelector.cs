@@ -3,7 +3,7 @@ using AutoBattler.Contracts;
 
 namespace AutoBattler.Cards.Selection;
 
-///<summary>Выбор отряда в консоли. Команды: номер карты, r1 (убрать), d (готово)</summary>
+///<summary>выбор отряда в консоли. Команды номер карты, r1 (убрать), d (готово)</summary>
 public sealed class ConsoleSquadSelector : ISquadSelector
 {
     //поток для чтения команд от игрока
